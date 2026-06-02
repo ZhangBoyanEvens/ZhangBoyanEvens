@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&duration=3200&pause=1200&color=6366F1&center=true&vCenter=true&width=620&lines=Hey%2C+I'm+Evens+Zhang+%F0%9F%91%8B;Full-Stack+%7C+Embedded+%7C+Automation;Building+things+that+actually+work" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&duration=3200&pause=1200&color=6366F1&center=true&vCenter=true&width=620&lines=Hey%2C+I'm+Evens+Zhang;Full-Stack+%7C+Embedded+%7C+Automation;Building+things+that+actually+work" alt="Typing SVG" />
 
-<h3>Evens Zhang</h3>
+<img src="https://readme-typing-svg.herokuapp.com?font=Righteous&size=56&duration=1&pause=99999&color=6366F1&center=true&vCenter=true&width=520&lines=Evens+Zhang" alt="Evens Zhang" />
 
 <p>
   <em>Diploma in Computer Engineering @ Singapore Polytechnic</em><br/>
@@ -18,10 +18,10 @@
 ## About Me
 
 ```text
-🎓  SP Computer Engineering (Diploma)     Apr 2024 → Apr 2027
-🔭  Full-stack · Embedded · Industrial automation
-💡  Strong in C++ & React — proactive, adaptable problem-solver
-🌐  Fluent in English · Native in Chinese
+SP Computer Engineering (Diploma)     Apr 2024 → Apr 2027
+Full-stack · Embedded · Industrial automation
+Strong in C++ & React — proactive, adaptable problem-solver
+Fluent in English · Native in Chinese
 ```
 
 Proficient in **C++** and **React**, with hands-on experience from software internships to factory-floor automation. I enjoy shipping clean UIs, reliable backends, and tinkering with **STM32 / ESP32 / Arduino** when hardware meets code.
@@ -120,6 +120,6 @@ Fall Detection Safety Vest — on-device TinyML fall detection with MPU6050, dua
 
 ![Profile Views](https://komarev.com/ghpvc/?username=ZhangBoyanEvens&color=6366f1&style=flat-square&label=PROFILE+VIEWS)
 
-**Thanks for stopping by** · Built with curiosity, coffee, and clean commits ☕
+**Thanks for stopping by** · Built with curiosity, coffee, and clean commits
 
 </div>
